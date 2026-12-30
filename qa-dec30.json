@@ -1,0 +1,60 @@
+{
+  "site": "en-powerheatpro",
+  "dashes": 0,
+  "em_dashes": 0,
+  "en_dashes": 0,
+  "spaced_hyphens": 0,
+  "banned_count": 0,
+  "banned_hits": [],
+  "missing_stops_count": 0,
+  "missing_stops_sample": [],
+  "prefix_dupes": [],
+  "excl_in_p": 0,
+  "missing_imgs": [],
+  "max_sibling_overlap": 9.02,
+  "sibling_overlaps": {
+    "powerheatpro": 6.07,
+    "power-heat-pro": 8.27,
+    "us-powerheatpro": 9.02,
+    "usa-powerheatpro": 8.93,
+    "eng-powerheatpro": 8.98
+  },
+  "identical_sents": {
+    "powerheatpro": [
+      "regular price 22220unit only for 7999unit hurry up",
+      "regular price 22220unit today from 7999unit get your discounted pack now whats in the box",
+      "limitedtime usa direct multipack savings active now",
+      "what happens after i click the power heat pro buy now button",
+      "go to official power heat pro checkout"
+    ],
+    "power-heat-pro": [
+      "regular price 22220unit only for 7999unit hurry up",
+      "regular price 22220unit today from 7999unit get your discounted pack now whats in the box",
+      "limitedtime usa direct multipack savings active now",
+      "what happens after i click the power heat pro buy now button",
+      "go to official power heat pro checkout"
+    ],
+    "us-powerheatpro": [
+      "regular price 22220unit only for 7999unit hurry up",
+      "regular price 22220unit today from 7999unit get your discounted pack now whats in the box",
+      "limitedtime usa direct multipack savings active now",
+      "what happens after i click the power heat pro buy now button",
+      "go to official power heat pro checkout"
+    ],
+    "usa-powerheatpro": [
+      "regular price 22220unit only for 7999unit hurry up",
+      "regular price 22220unit today from 7999unit get your discounted pack now whats in the box",
+      "limitedtime usa direct multipack savings active now",
+      "what happens after i click the power heat pro buy now button",
+      "go to official power heat pro checkout"
+    ],
+    "eng-powerheatpro": [
+      "regular price 22220unit only for 7999unit hurry up",
+      "regular price 22220unit today from 7999unit get your discounted pack now whats in the box",
+      "limitedtime usa direct multipack savings active now",
+      "what happens after i click the power heat pro buy now button",
+      "go to official power heat pro checkout"
+    ]
+  },
+  "word_count": 2325
+}
